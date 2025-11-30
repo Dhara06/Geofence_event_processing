@@ -1,0 +1,32 @@
+[
+  {
+    "id": "airport",
+    "name": "Airport Zone",
+    "type": "circle",
+    "center": {
+      "lat": 26.9124,
+      "lon": 75.7873
+    },
+    "radius_m": 8000
+  },
+  {
+    "id": "downtown",
+    "name": "Downtown",
+    "type": "circle",
+    "center": {
+      "lat": 26.9157,
+      "lon": 75.818
+    },
+    "radius_m": 3000
+  },
+  {
+    "id": "station",
+    "name": "Central Station",
+    "type": "circle",
+    "center": {
+      "lat": 26.9211,
+      "lon": 75.7785
+    },
+    "radius_m": 1500
+  }
+]
